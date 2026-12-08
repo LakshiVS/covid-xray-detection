@@ -67,6 +67,10 @@ python run.py
 
 Then open http://127.0.0.1:5000. Set a `SECRET_KEY` environment variable to keep sessions across restarts. Some images and videos used by the page templates are also not included, so those spots will show as missing.
 
+## Credits
+
+Built together with [Karthik R](https://github.com/karthikr-0706), who worked on the four-class model and web app with me.
+
 ## Tech stack
 
 Python · TensorFlow/Keras · scikit-learn · Flask · SQLAlchemy · Bootstrap
