@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
+*.h5
+*.keras
+instance/
+*.site
+*.db
+webapp/detection/uploads/
+kaggle.json
+.DS_Store
