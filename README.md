@@ -69,7 +69,7 @@ Then open http://127.0.0.1:5000. Set a `SECRET_KEY` environment variable to keep
 
 ## Credits
 
-Built together with [Karthik R](https://github.com/karthikr-0706), who worked on the four-class model and web app with me.
+Built together with [Karthik R](https://github.com/karthikr-0706).
 
 ## Tech stack
 
